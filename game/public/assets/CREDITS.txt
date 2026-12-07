@@ -1,0 +1,40 @@
+AUDIO
+  engine/idle.mp3 · Car Sound Effects Pack (Low Quality) (https://opengameart.org/content/car-sound-effects-pack-low-quality), Car_Engine_Loop · GGBotNet · CC0
+  engine/onload_mid.mp3 · Car Engine Loop 96kHz, 4s (https://opengameart.org/node/6576) · qubodup · CC-BY 3.0 (used under CC-BY, not GPL)
+  engine/onload_high.mp3, engine/offload.mp3 · racing car engine sound loops (https://opengameart.org/content/racing-car-engine-sound-loops) · domasx2 · CC0
+  sfx/tyre_squeal.mp3 · Car tire squeal skid loop (https://opengameart.org/content/car-tire-squeal-skid-loop) · audible-edge (Tom Haigh) · CC-BY 3.0
+  sfx/siren_wail.mp3 · Sirens and Alarm Noise (https://opengameart.org/content/sirens-and-alarm-noise) · aquinn · CC0
+  sfx/city_ambience.mp3 · High traffic road sounds (https://opengameart.org/content/high-traffic-road-sounds) · IgnasD · CC0
+  sfx/horn.mp3, sfx/door_open.mp3, sfx/door_close.mp3 · Car Sound Effects Pack (Low Quality) (https://opengameart.org/content/car-sound-effects-pack-low-quality) · GGBotNet · CC0
+  sfx/impact_heavy.mp3 · Crash Collision (https://opengameart.org/content/crash-collision) · qubodup · CC0
+  sfx/impact_metal.mp3, sfx/impact_light.mp3 · 75 CC0 breaking / falling / hit sfx (https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx) · rubberduck · CC0
+  sfx/glass_break.mp3 · Glass Break (https://opengameart.org/content/glass-break) · Till Behrend · CC0
+  sfx/explosion.mp3 · 2 High Quality Explosions (https://opengameart.org/content/2-high-quality-explosions) · Michel Baradari (apollo-music.de) · CC-BY 3.0
+  sfx/gear_shift.mp3 · Some sounds (https://opengameart.org/content/some-sounds-0) · Ziph · CC0
+  music/menu_cyberpunk_moonlight_sonata.mp3 · Cyberpunk Moonlight Sonata (https://opengameart.org/content/cyberpunk-moonlight-sonata) · Joth · CC0
+  music/pursuit_chase.mp3 · Chase! (https://opengameart.org/content/chase) · Ted Kerr (Wolfgang_) · CC0
+  music/radio_midnight_drive.mp3 · Midnight Drive (https://opengameart.org/content/midnight-drive) · congusbongus · CC0
+  music/radio_synth_wave.mp3 · Synth Wave (https://opengameart.org/content/synth-wave) · Alex McCulloch (Pro Sensory) · CC0
+  music/radio_space_city.mp3 · Space City (https://opengameart.org/content/space-city) · MintoDog · CC0
+  music/radio_chill_lofi.mp3 · Chill lofi inspired (https://opengameart.org/content/chill-lofi-inspired) · omfgdude · CC0
+CARS
+  nightshade_hero.glb, sedan_lod.glb · "CarConcept" from the Khronos glTF Sample Assets, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept · Eric Chadwick, Darmstadt Graphics Group GmbH (2024) · CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  traffic_sedan.glb (traffic, taxi, police) · https://app.gazebosim.org/OpenRobotics/fuel/models/Prius%20Hybrid · Ian Chen, Open Robotics · CC0 1.0
+  traffic_hatch.glb · https://app.gazebosim.org/OpenRobotics/fuel/models/Hatchback · Nate Koenig, Open Robotics · CC0 1.0
+  traffic_suv.glb · https://app.gazebosim.org/OpenRobotics/fuel/models/SUV · Nate Koenig, Open Robotics · CC0 1.0
+  traffic_pickup.glb · https://app.gazebosim.org/OpenRobotics/fuel/models/Pickup · Nate Koenig, Open Robotics · CC0 1.0
+CHARACTERS
+  woman.glb (~175 KB) · Michelle.glb (Mixamo character "Michelle", rigged) · https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Michelle.glb · Adobe Mixamo, via three.js examples · Mixamo characters/animations: royalty-free for use in games under Adobe's Mixamo terms
+  officer.glb (~345 KB, incl. Idle/Walk/Run clips) · Soldier.glb (Mixamo "Vanguard" + Mixamo clips) · https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Soldier.glb · Adobe Mixamo, via three.js examples · as above
+  anims.glb (~240 KB, skeleton + idle/walk/run/agree/headShake/sad_pose/sneak_pose) · Xbot.glb (Mixamo X Bot + Mixamo clips; mesh removed) · https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Xbot.glb · Adobe Mixamo, via three.js examples · as above
+CITY
+  tex/asphalt_02_* · Asphalt 02 (roads) · https://polyhaven.com/a/asphalt_02 · Rob Tuytel · CC0
+  tex/concrete_pavement_* · Concrete Pavement (sidewalks) · https://polyhaven.com/a/concrete_pavement · Charlotte Baglioni · CC0
+  tex/red_brick_03_* · Red Brick 03 (walk-up facades) · https://polyhaven.com/a/red_brick_03 · Rob Tuytel · CC0
+  tex/concrete_wall_008_* · Concrete Wall 008 (office facades, kerbs, trim) · https://polyhaven.com/a/concrete_wall_008 · Dario Barresi, Charlotte Baglioni · CC0
+  tex/plastered_wall_02_* · Plastered Wall 02 (residential facades) · https://polyhaven.com/a/plastered_wall_02 · Charlotte Baglioni · CC0
+  tex/concrete_floor_worn_001_* · Concrete Floor Worn 001 (docks, roofs, forecourt, market floor) · https://polyhaven.com/a/concrete_floor_worn_001 · Dimitrios Savva, Rico Cilliers · CC0
+  tex/leafy_grass_* · Leafy Grass (park lawns, tree canopies) · https://polyhaven.com/a/leafy_grass · Charlotte Baglioni · CC0
+  tex/corrugated_iron_02_* · Corrugated Iron 02 (shipping containers) · https://polyhaven.com/a/corrugated_iron_02 · Jenelle van Heerden, Sergej Majboroda · CC0
+  hdri/shanghai_bund_1k.hdr · Shanghai Bund (night reflections / IBL) · https://polyhaven.com/a/shanghai_bund · Greg Zaal · CC0
+  hdri/kloppenheim_07_puresky_1k.hdr · Kloppenheim 07 Pure Sky (overcast night sky) · https://polyhaven.com/a/kloppenheim_07_puresky · Greg Zaal, Jarod Guest · CC0
